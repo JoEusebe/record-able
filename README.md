@@ -1,7 +1,7 @@
 Non-paid sponsor:
 --
 ![showcase](https://cdn.modrinth.com/data/cached_images/c492ccf06e399d32da83829fcdb591655fcea2d0_0.webp)
-[My discord admin's resource pack!](https://packsmc.com/pack/partisans-pvp-overlay-c7dc10be)
+[My dis and mod's co-owner resource pack!](https://packsmc.com/pack/partisans-pvp-overlay-c7dc10be)
 --
 
 ## Record-able
